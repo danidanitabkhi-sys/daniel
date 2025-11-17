@@ -1,2 +1,4 @@
 # daniel
-سلام، من دانیل هستم؛ سئوکار تکنیکال و دولوپر فول‌استک با تمرکز روی عملکرد، سرعت و رتبه‌گیری واقعی در گوگل. در چند سال گذشته مدیریت سئو و توسعه بیش از ۱۲ سایت رقابتی در ایران و امارات (دوبی) رو بر عهده داشتم و تونستم نتایج خیلی ملموسی برای کسب‌وکارها ایجاد کنم.
+Hello, I’m Daniel — Technical SEO Specialist & Full-Stack Developer specializing in performance, site speed, and real, sustainable Google rankings.
+
+Over the past several years, I have led the SEO and development of more than 12 highly competitive websites in Iran and the UAE (Dubai), consistently delivering tangible business results for my clients.
